@@ -1,4 +1,4 @@
-Welcome to the Croc-My-World wiki!
+# Welcome to the Croc-My-World wiki!
 
 A documentation of our two week team challenge to create a facebook style app using Ruby on Rails.
 
