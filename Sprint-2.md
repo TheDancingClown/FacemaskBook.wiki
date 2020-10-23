@@ -14,4 +14,4 @@ Did individual learning/research then continued to connect Users to Posts.
 > Team 2:
 Started setting up Update/Destroy methods for Users focusing on TDD.
 
-As day progressed both teams started struggling with conflicts with the User model/class. We discussed re-creating Users with the Devise gem which take care of all the controllers necessary for user creating and for user sessions. 
+> As the day progressed both teams started struggling with conflicts with the User model/class. We discussed re-creating Users with the Devise gem which take care of all the controllers necessary for user creating and for user sessions. 
