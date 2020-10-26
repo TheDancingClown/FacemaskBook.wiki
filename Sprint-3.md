@@ -14,7 +14,7 @@
 - After lunch, we discussed in more details what we still needed to do in order to make sure that our MVP is finished and looked through all of the necessary features on Trello. 
 - Started working on controller tests and exploring possible route and implementation of Factory girl.
 
-**Monday 26th of October **
+**Monday 26th of October**
 
 -everyone came back to the project with a bit more understanding of how rails works and we delegated work that was left to do from the core MVP requirements:
 -Comments controller
