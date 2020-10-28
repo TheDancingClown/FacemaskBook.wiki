@@ -9,5 +9,5 @@
 ### 28th Oct
 **Tasks:**
 - continue with friend requests
-- start on a profile page and avatars for each profile
+- start on a profile page and add avatars for each profile
 - more CSS styling
