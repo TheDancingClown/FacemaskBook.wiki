@@ -1,5 +1,5 @@
 ### 27th Oct
-What we did:
+**What we did:**
 
 
 
