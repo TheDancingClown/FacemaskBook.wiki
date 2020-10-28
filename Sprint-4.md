@@ -1,4 +1,4 @@
-27th Oct### 
+### 27th Oct
 What we did:
 
 
