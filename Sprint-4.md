@@ -1,8 +1,8 @@
 ### 27th Oct
 **What we did:**
-- implemented a like button for each post
+- started and completed a like button for each post
 - started a friend request feature
-- add CSS to the pages
+- added CSS including the styling of the comments to the post page
 
 
 
