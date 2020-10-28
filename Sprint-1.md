@@ -1,6 +1,6 @@
 Day 1: 
 
-Planning and setup. Details on the initial sprint page.
+This was mainly focussed on planning and setting up the project. Details of our planning meeting can be found on the Initial Stand-up page.
 
 Day 2: 
 
