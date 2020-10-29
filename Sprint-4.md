@@ -1,3 +1,5 @@
+![](http://www.clipartbest.com/cliparts/9cR/A6E/9cRA6EGce.jpeg)
+
 ### 27th Oct
 **Tasks:**
 - started and completed a like button for each post
