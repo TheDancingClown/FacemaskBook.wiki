@@ -1,3 +1,5 @@
+![](http://www.clipartbest.com/cliparts/9cR/A6E/9cRA6EGce.jpeg)
+
 Day 1: 
 
 This was mainly focussed on planning and setting up the project. Details of our planning meeting can be found on the Initial Stand-up page.
