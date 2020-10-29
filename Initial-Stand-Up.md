@@ -1,3 +1,5 @@
+![](http://www.clipartbest.com/cliparts/9cR/A6E/9cRA6EGce.jpeg)
+
 The main focus of our first morning stand up after being placed into teams was our team charter.
 
 The team charter is a statement of our objectives and goals for the team and ourselves personally.
